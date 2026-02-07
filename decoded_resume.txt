@@ -1,0 +1,455 @@
+bjbjj
+K Jagdishwar Rao
+E-Mail:-bi.jagdish15@gmail.com
+Software Engineer                                                                    Mobile:  +91-8792129792
+Profile Summary:
+Having 8.7 years of work experience on Informatica Power Center, DBMS, Teradata SQL and Teradata Utility like BTEQ,TPT, SQL Sever, Profisee MDM.
+Having good experience in Data Warehouse concepts and ETL concepts.
+Prepared Design Documents and Live Documents for Post production.
+Worked on Informatica Power Center Transformations such as Source Qualifier, Lookup, Filter, Expression, Router, Joiner, Update Strategy and Sorter.
+Having Good Knowledge in PYTHON language.
+Having 5+ years of experience in Oracle DBMS, Teradata, IBMDB2 etc.
+Created Unit test cases and written unit test results.
+Installed Virtual machine in personal Laptop.
+Having good knowledge in UNIX, WHERESCAPE,CA7A scheduling tool.
+Having good knowledge in Reporting Tool like Cognos 10.2., Tableau, Power BI.
+Possess good interpersonal, leadership and communication skills.
+Diverse background with fast learning skills and creative analytical abilities with good technical skills and problem solving skills.
+Work Experience:
+Worked as Associate in Infosys Pvt Ltd, Chennai from Sep 2022 to Feb 2023.
+Worked as Associate in Systech Solution, Chennai from Jul 2019 to Aug 2022.
+Worked as Associate in Cognizant Technologies Solution, Chennai from Apr 2018 to Apr 2019.
+Worked as Engineer IT in Deloitte, Bangalore from Dec 2016 to Apr 2017.
+Worked as ETL Consultant in Arrow Electronics Pvt Ltd, Bangalore from Jun 2016 to Dec 2016.
+Worked as a Software Engineer in Sonata Software Ltd, Bangalore from Dec 2012 to May 2016.
+Educational Details:
+MCA from Magnus School of Business, University of Mysore with 72%.
+B.Sc from M.V.R degree and PG College, Andhra University with 59%.
++2 from Saraswati Vidhya Mandir, CHSE, with 56%.
+Technical Skills:
+    ETL Tool                      : Informatica Power Center 8.x/9.5/9.6.
+    Database                    : Oracle 9i/10g, Teradata 15, IBM DB2, SQL server.
+    Operating System     : Windows, UNIX.
+    Tools                           :  SQL Assistant, Cognos 10.2, Profisee MDM
+    Utilities                      : BTEQ, FASTLOAD, MLOAD, TPUMP, FASTEXPORT
+Project 10 :
+Project Title
+:  MMIT Formulary Automation
+Client
+: CVS Health 
+Duration
+: Sep 2022- Feb 2023
+Role
+: Technology Lead
+Description:
+CVS Health is American Health company that owns CVS pharmacy, a retail pharmacy chain, CVS caremark, CVS benefit Manager and a health insurance provider among many other brands. Pharmacy benefit manager is the 3rd party administrator for prescribing drug program. RXClaim is the main adjudication engine between PBM.
+Roles &Responsibilities:
+Created informatica mapping to load data from Source(flat file) to Landing table(Teradata).
+Created TPT script to load data from Source table to landing zone.
+Ran Usages in putty to load data from source to landing  to stage to target table.
+Created UTR document with Screenshot and took signoff from testing team.
+Project 9 :
+Project Title
+:  DEET
+Client
+: Purchasing power, LLC 
+Duration
+: Feb 2022- Aug 2022
+Role
+: Senior Software Engineer
+Description:
+Purchasing power is leading specialty e-retailer offering consumer products, vacations and online education services through an easy and convenient payment plan. Our customers love us because we make paying for their purchases stress- and hassle-free. The automatic payments help them to avoid penalty fees and ballooning interest associated with other payment options. Purchasing Power is 
+Powering People to a Better Life
+ through its employee purchase program, financial literacy efforts and charitable contributions.
+Roles &Responsibilities:
+Fixed the production issues like Stage1, stage2, remit stage, eligibility stage, final remit.
+Fixed the Remit issues like No Cashappid issue, Multiple Cashappid issue, NO amount or No Caustid issue etc.
+Fixed Eligibility issue like Rowcount, insert, salary, Payfrequency, Division etc threshold.
+Created new Pentaho transformation and job for new client lunch.
+Project 8 :
+Project Title
+:  Pixelle Solution
+Client
+: Pixelle Speciality Solution 
+Duration
+: Feb 2021- Dec 2021
+Role
+: Senior Software Engineer
+Description:
+Pixelle specialty solution largest and fastest-growing manufacturer of specialty papers in North America, Pixelle Specialty Solutions
+ offers a comprehensive portfolio of products that make life look better every day. From the first cup of to-go coffee in the morning to the bestsellers, we read at night, we improve life through innovation, quality and expertise. Our high-performance solutions help customers boost brand appeal, improve user experience and support sustainability goals.
+Roles &Responsibilities:
+Interacted with client and designing the Design document.. 
+Developed the Forms, Fastapp,Presentation view using Profisee MDM tool.
+Implemented Data quality rule, relationship, Hierarchy and created the workflow for models.
+Migrated the code from Development to QA and to Production.
+Worked with Reference tables and bug fixing.
+Involved in creating Design document, Post Production Document and UAT document, created the base line to move data to different environment.
+Project 7 :
+Project Title
+:  Online Grocery
+Client
+: Walmart
+Duration
+: Jul 2019- Nov 2020
+Role
+: Senior Software Engineer
+Description:
+Walmart is an American multinational
+ HYPERLINK "https://en.wikipedia.org/wiki/Retail_companies" \o "Retail companies" 
+retail corporation
+that operates a chain of
+ HYPERLINK "https://en.wikipedia.org/wiki/Hypermarket" \o "Hypermarket" 
+hypermarkets
+(also called supercenters), discount
+ HYPERLINK "https://en.wikipedia.org/wiki/Department_store" \o "Department store" 
+department stores
+, and
+ HYPERLINK "https://en.wikipedia.org/wiki/Grocery_store" \o "Grocery store" 
+grocery stores
+from the United States, headquartered in
+ HYPERLINK "https://en.wikipedia.org/wiki/Bentonville,_Arkansas" \o "Bentonville, Arkansas" 
+Bentonville, Arkansas
+. The company operates under the name Walmart in the United States and Canada. Walmart's operations are organized into four divisions: Walmart U.S., Walmart International,
+ HYPERLINK "https://en.wikipedia.org/wiki/Sam%27s_Club" \o "Sam's Club" 
+Sam's Club
+and Global eCommerce. The company offers various retail formats throughout these divisions, including supercenters, supermarkets, hypermarkets, warehouse clubs, cash-and-carry stores, home improvement, specialty electronics, restaurants, apparel stores, drugstores, convenience stores, and digital retail.
+Roles &Responsibilities:
+Involved in Analysing the user requirements. 
+Involve in Development and Production support.
+Created the dashboard using Tableau software.
+Worked with different fixes like incremental and History fix in Teradata procedure.
+Involved in creating Design document, Post Production Document and created the base line to move data to different environment.
+Project 6 :
+Project Title
+:  Blue Cross and Blue Shield of Minnesota
+Client
+: Cognizant Technologies Solution
+Duration
+: Apr 2018- Apr 2019
+Role
+: Associate
+Description:
+Blue Cross and Blue Shield of Minnesota has been dedicated to providing quality, cost-effective health plans and unique health programs. We do this through innovation, leadership, community involvement and by staying true to our mission of making a healthy difference in people
+s lives.
+Roles &Responsibilities:
+Involved in Analysing the user requirements. 
+Involve in production support, CA7A scheduling tool
+Fixed the issue in wherescape in production.
+Worked with different fixes like incremental and History fix in Teradata procedure.
+Involved in creating Design document, Post Production Document and created the base line to move data to different environment.
+Project 5 :
+Project Title
+:  Blue Choice(Anthem)
+Client
+: Deloitte
+Duration
+: Dec 2016- Apr 2017
+Role
+: ETL Consultant
+Description:
+Anthem Inc.
+is an American
+HYPERLINK "https://en.wikipedia.org/wiki/Health_insurance_company" \o "Health insurance company"
+health insurance company
+founded in the 1940s, prior to 2014 known as
+WellPoint, Inc. It is the largest for-profit
+HYPERLINK "https://en.wikipedia.org/wiki/Managed_health_care" \o "Managed health care"
+managed health care
+company in the
+HYPERLINK "https://en.wikipedia.org/wiki/Blue_Cross_Blue_Shield_Association" \o "Blue Cross Blue Shield Association"
+Blue Cross and Blue Shield Association
+. It was formed when Anthem Insurance Company acquired WellPoint Health Networks, Inc., with the combined company adopting the name WellPoint
+Roles &Responsibilities:
+Involved in in Analysing the user requirements. 
+Involves extraction, transformation and loading of data from multiple sources to the target data base. 
+Involved in Data loading into the Staging database in DEV,SIT,UAT environments.
+Involved in creating the request for SIT,UAT and PROD in SNOW(Servicenow).
+Worked on Transformations like Filter, Joiner, Lookup, Update Strategy, Expression and sorter. 
+Involved in creating the parameter files.
+Created Unit test cases and written unit test results.
+Involved in creating the Design Document, Checklist, UTC(Unit Test Case).
+Project 4 :
+Project Title
+:  GBIR(Global Business Intelligence and Reporting)
+Client
+: Arrow Electronics
+Duration
+: June 2016- Dec 2016
+Role
+: ETL Consultant
+Description:
+The company specializes in distribution and value added services relating to electronic components
+and computer products. Basic electronic components may be packaged discretely, as arrays or networks of like components, or integrated inside of packages such as semiconductor integrated circuits, hybrid integrated circuits or thick film
+devices.
+Roles &Responsibilities:
+Involved in in Analyzing the user requirements. 
+Involved in scheduling the workflow in Appworx. 
+Involved in writing scripts like BTEQ,Fastload, MULTILOAD. 
+Worked in Data Extraction, Data Transformation and Data loading from source to staging and Targets. 
+Worked on Transformations like Filter, Router, Joiner, Lookup, Update Strategy Sequence generator Expression and sorter. 
+Involved in creating the parameter files.
+Involved in creating the Design Document and Checklist.
+Project 3 :
+Project Title
+:  Customer Risk Management
+Client
+:  NBT Bancrop Inc, USA
+Duration
+: May 2015- May 2016
+Role
+: ETL Developer
+Description:
+                  The global investment bank serving the financial needs of corporation, institution, government and high-net-growth investors worldwide. Unlike normal banking this provide per day loan i.e, small loans for short period. They have a system in place called Advantage which captures data into flat files. They need a data warehouse so that they can maintain a historical data for central location for integration, analyze the business from different location, according to profit area, which is used to take DSS by decision managers.
+Roles &Responsibilities:
+Involved in in Analyzing the user requirements. 
+Involved in understanding the Technical Design Documents and source to target mappings. 
+involved extraction, transformation and loading of data from multiple sources to the target database. 
+Involved in writing scripts like BTEQ, MULTILOAD. 
+Involved in writing the SQL queries using join conditions.
+Worked in Data Extraction, Data Transformation and Data loading from source to staging and then to targets. 
+Created the unit test cases for complex mapping.
+Worked on Transformations like Filter, Router, Joiner, Lookup, Update Strategy Sequence Generator Expression and sorter. 
+Involved in Slowly Changing Dimension Type2.
+Project #2
+Project Title
+: KPN Telecom
+Client
+: KPN, Netherland
+Duration
+: Feb 2014- Apr 2015
+Role
+: ETL Developer
+Description:
+A customer calls/emails KPN or KPN calls/emails a customer, as a result a customer interaction will be created. The customer interaction will be stored in a Siebel activity; the activity includes a summary of the topic of the interaction. Web service client request message through Enterprise Application Integration to cleanse the customer data using ETL process and sends the CRMML out message to downstream systems.ETL process will create CRMML out message using transaction code sent in request message.
+Roles &Responsibilities:
+Extensively worked in data Extraction, Transformation and loading from source to target system using BTEQ, FASTLOAD and MULTILOAD.
+Involved in writing scripts like BTeq , Multiload using Teradata SQL as per requirements.
+Extensively worked on transformations like Filter, Expression, Router, Lookup, Update Strategy, Sequence generator.
+Involved in designing Slowly Changing Dimensions as per requirements.
+Involved in Performance tuning of the required mappings to improve the efficiency while loading the data. 
+Project #1
+Project Title
+: Sales Information System
+Client
+: The American appliance center
+Duration
+: Aug 2012- Jan 2014
+Role
+: ETL Developer
+Description:
+The American appliance center is organized around seven appliance market platform namely, Refrigerator, Cooking, Ovens, Microwaves, Laundry, Dishwasher and Water heater. ACC offers complete solution, spanning product across ACC division. The solution based on a wide verity of products including motors, fans, electronic and electro mechanical control, pumps, water waves and others. They need a DWH to maintain the complete historical data in a centralized location, to take decisions by the decisions managers.
+Roles &Responsibilities:
+Extracted data from various source systems like, Oracle and Flat files.
+Worked on Informatica Designer Tool
+s components 
+ Source Analyzer, Warehouse Designer, Transformation Developer, and Mapping Designer.
+Created mappings using transformations such as Source Qualifier, Aggregator, Lookup, Joiner, Router. 
+Worked with Mapping Parameters and session parameters to pass the values dynamically.
+Implemented Type 2 Slowly Changing Dimensions of Effective Date Range.
+Extensively used ETL tool Informatica to load data from Data Mart to Data Warehouse, which is Oracle database
+Created sessions to run the mappings and took necessary measures to improve the load performance
+}kYE
+$`'0*
+hP8 
+mTm;#
+rK9K9K9
+hg0&
+hg0&
+gd{'
+gd{'
+gd{'
+jXjXjXjXG
+h.]&
+hg0&
+gd{'
+gd{'
+h`!@
+hWIC
+h`!@
+gd.]&
+gd.]&
+bbRbRbR
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+sssssssss
+]]ssss
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+h.]&
+gd.]&
+gd.]&
+gd.]&
+llUCUU
+h.]&
+h.]&
+mm\>
+ph"""
+mXmXmXmXmmXmXmXmXmXm
+kkkWkkW&
+ph"""
+gdLPw
+hLPw
+hLPw
+hLPw
+hLPw
+gdLPw
+gdLPw
+gdLPw
+gdLPw
+|dL;Ld'd
+hLPw
+hLPw
+hLPw
+ph"""
+ph"""
+hLPw
+hLPw
+rrZBB
+hWIC
+hLPw
+hLPw
+ph"""
+hWIC
+ph"""
+ph"""
+ph"""
+ph"""
+ph"""
+_F_F
+hWIC
+hWIC
+gdJP
+gdWIC
+hWIC
+h`!@
+hWIC
+hWIC
+h;Ne
+h`!@
+gdJP
+ph%%%
+h`!@
+ph%%%
+ph%%%
+ph%%%
+ph%%%
+ph%%%
+ZAZA
+h$:6
+h$:6
+gd cA
+gdJP
+kYGkk6%
+hWIC
+ph%%%
+{d{L2
+h{.x
+h;Ne
+gdnG
+sZsA
+s]F/F
+hWIC
+gdnG
+gd cA
+gd3v
+taaNa
+h`!@
+VV>V
+h cA
+YC-C
+hWIC
+h cA
+h cA
+XJJ9z
+gd cA
+gd cA
+gd cA
+gd cA
+gd cA
+h=0A
+h=0A
+h cA
+h cA
+h cA
+gd cA
+[Content_Types].xml
+_rels/.rels
+theme/theme/themeManager.xml
+sQ}#
+theme/theme/theme1.xml
+"GJK
+TcKBc
+v[`E
+'.Lq
+yDQ"Q
+Z6/H
+ud9c
+J{rJ
+Q/B)L
+lC=h
+W!alf
+AXl:X
+PxzSq]y<u
+;B=s!
+q5;3
+BU`M
+b!e9#i
+`571
+0xn?G
+theme/theme/_rels/themeManager.xml.rels
+6?$Q
+K(M&$R(.1
+[Content_Types].xmlPK
+_rels/.relsPK
+theme/theme/themeManager.xmlPK
+theme/theme/theme1.xmlPK
+theme/theme/_rels/themeManager.xml.relsPK
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+[Content_Types].xml
+dlyLho
+;d]6
+yJ.;
+_rels/.rels
+fLV:*
+]m@=
+T;GI
+b9`5
+drs/e2oDoc.xml
+#R+^
+-3VS
+%)ZKL'
+=@7Y
+KHqM4
+4f8-
+I]Uu
+drs/downrev.xmlL
+.IRi
+[Content_Types].xmlPK
+_rels/.relsPK
+drs/e2oDoc.xmlPK
+drs/downrev.xmlPK
+Nh26
+USER
+Normal
+K Jagdishwar Rao
+Microsoft Office Word
+Broadridge Financial Solutions
+Title
+_PID_HLINKS
+049de2d3468d4a19bad9c3fa904b4189
+Microsoft Word 97-2003 Document
+MSWordDoc
+Word.Document.8
